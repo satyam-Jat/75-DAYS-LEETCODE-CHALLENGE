@@ -45,11 +45,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1046-last-stone-weight](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/1046-last-stone-weight) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [0992-subarrays-with-k-different-integers](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/0992-subarrays-with-k-different-integers) |
+| [0051-n-queens](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/0051-n-queens) |
 ## Backtracking
 |  |
 | ------- |
 | [0046-permutations](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/0046-permutations) |
 | [0022-generate-parentheses](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/0051-n-queens) |
 ## Hash Table
 |  |
 | ------- |
@@ -362,4 +364,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/0022-generate-parentheses) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/satyam-Jat/75-DAYS-LEETCODE-CHALLENGE/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
